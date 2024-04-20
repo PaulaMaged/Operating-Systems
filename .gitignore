@@ -1,5 +1,4 @@
 ### VisualStudioCode ###
-.vscode/*
 
 # Local History for Visual Studio Code
 .history/
@@ -69,3 +68,5 @@ modules.order
 Module.symvers
 Mkfile.old
 dkms.conf
+config.bat
+node_modules
